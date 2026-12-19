@@ -15,8 +15,11 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@socket.io/redis-adapter": "^8.3.0",
+    "@upstash/redis": "^1.41.1",
     "cors": "^2.8.5",
     "express": "^5.1.0",
+    "ioredis": "^6.2.0",
     "lucide-react": "^0.511.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",

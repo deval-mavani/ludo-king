@@ -37,7 +37,8 @@ export function useLudoSocket() {
 
   useEffect(() => {
     const socket: Socket<ServerToClientEvents, ClientToServerEvents> = io({
-      transports: ['websocket', 'polling'],
+      path: '/api/socket-io',
+      transports: ['websocket'],
     });
     socketRef.current = socket;
 
